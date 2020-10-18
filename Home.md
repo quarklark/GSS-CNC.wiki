@@ -3,6 +3,7 @@ GSS CNC Wiki
 This is a central place to hold everything relating to the CNC at GSS. 
 
 - [CNC Checklist](checklist)
+- [Machine Specifications](machine-specifications)
 - How to report a problem (report a bug)
 - Known issues
 - Things to work on / open questions
