@@ -1,10 +1,11 @@
 Machine Specifications:
-- Bed size
-- Max toolpath working area
-- Z-axis travel
-- Max jog speed
-- Max spindle speed
-- Units (imperial/metric)
+- Bed size: 
+- COLLET SIZE: SY0Z20/EOC12 
+- Max toolpath working area: 
+- Z-axis travel: 
+- Max jog speed: 
+- Max spindle speed: 
+- Units: (imperial/metric?)
 
 Software:
 - Post-processor link
