@@ -20,6 +20,8 @@
 - [ ] Lower the z-axis and find distance from material with feeler gauge
 - [ ] Zero the z-axis using the *IMPERIAL* (inches) measurement from the feeler gauge (not mm)
 - [ ] Start the spindle
+- [ ] Confirm that your z-axis zero was set using *inches*
+- [ ] Confirm that you zeroed the z-axis to the top/bottom of the material, matching your program
 - [ ] Run the program
 
 # Tear-Down
