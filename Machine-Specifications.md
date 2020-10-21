@@ -13,7 +13,7 @@ Software:
 Hardware:
 - Machine make/model
 
-
+![spindle vfd](images/spindle-vfd.png)
 
 
  
